@@ -1,4 +1,4 @@
-    /* ==========================================================
+/* ==========================================================
       CLICK CELL - Estilos
       Paleta: fundo escuro + dourado (logo) + gradiente Instagram
       ========================================================== */
@@ -221,7 +221,7 @@
       flex: none; width: 160px; height: 160px; border-radius: 50%; padding: 4px;
       background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
     }
-    .ig__avatar-in { display: block; width: 100%; height: 100%; border-radius: 50%; padding: 5px; background: #000; }
+    .ig__avatar-in { display: block; width: 100%; height: 100%; border-radius: 50%; padding: 5px; background: #000; overflow: hidden; }
     .ig__info { flex: 1; min-width: 280px; max-width: 520px; }
     .ig__top { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; }
     .ig__top h3 { font-size: 1.25rem; font-weight: 400; margin-right: 8px; }
@@ -319,6 +319,7 @@
       html { scroll-behavior: auto; }
       .reveal { opacity: 1; transform: none; }
     }
+
     /* ---------- Logo (embutida) ---------- */
     .logo {
       display: block; background-color: #35363b;
@@ -326,5 +327,12 @@
       background-image: url("https://i.ibb.co/1GtMgKcc/Gemini-Generated-Image-i7gy5qi7gy5qi7gy.jpg");
       background-size: cover; background-position: center; background-repeat: no-repeat;
     }
-    .logo--avatar { width: 100%; height: 100%; border-radius: 50%; background-size: 82%; background-repeat: no-repeat; }
-
+    .logo--avatar {
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #121318 !important;
+      background-size: 135% !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important;
+    }
